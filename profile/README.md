@@ -1,14 +1,10 @@
 
-**CyanBukkit | 青桐工作室**  
-*A Minecraft Server Innovation Hub | 我的世界服务器技术革新中心*
+**CyanBukkit **  
+*A Minecraft Server Innovation Hub  *
 
 ---
 
-### 🌐 简介 | About Us
-**CyanBukkit** 是诞生于中国大陆的 Minecraft 服务器开源技术工作室，专注于：  
-- 高性能服务器开发
-- 插件生态优化
-- 跨时代游戏体验设计  
+### 🌐 About Us
 
 **CyanBukkit** is a China-based open-source studio dedicated to:  
 - Minecraft server development  
@@ -21,37 +17,31 @@
 
 ---
 
-### 🛠️ 核心使命 | Core Mission
-| 中文使命 | English Mission |
-|---------|-----------------|
-| 连接玩家与技术创新的桥梁 | Bridging players and technological innovation |
-| 推动开源协作的服务器社区 | Promoting open-source collaboration in server communities |
-| 探索 Minecraft 服务器的未来形态 | Exploring the future of Minecraft server technology |
+### 🛠️ Core Mission
+ Bridging players and technological innovation 
+ Promoting open-source collaboration in server communities 
+ Exploring the future of Minecraft server technology 
 
 ---
 
-### 🚀 主要目标 | Key Goals
-**核心框架开发**  
-✅ 开发稳定高效的 Spigot/Bukkit 插件  
+### 🚀  Key Goals
+**核心框架开发** 
 ✅ Building robust Spigot/Bukkit core frameworks  
 
 **生态建设**  
-🎧 制作更好的音频媒体教程  
 📚 Creating revolutionary cross-version plugin systems  
 
 **开发者工具**  
-🔧 构建开发者友好型工具链  
 🛠️ Developing developer-friendly toolchains  
 
 ---
 
-### 🎯 口号 | Slogan
-**始于与新时代接轨**  
+### 🎯  Slogan
 *Beginning with Integration into the New Era*
 
 ---
 
-### 🔧 技术栈 | Tech Stack
+### 🔧  Tech Stack
 
 ```scala
 "Java 17+"       :: "核心开发语言",
