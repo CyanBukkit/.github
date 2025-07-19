@@ -12,8 +12,8 @@
 - Next-generation gameplay design  
 
 📁 代码仓库:  
-- GitHub 开源项目: https://github.com/CyanBukkit  
-- 多元化项目存储: https://gitee.com/cyanbukkit  
+- GitHub 开源项目: https://github.com/CyanBukkit  (常年不更新)
+- 多元化项目存储: https://gitee.com/cyanbukkit     (日更)
 
 ---
 
