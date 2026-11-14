@@ -23,7 +23,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p><strong><a href="https://github.com/CyanBukkit/qianniu-cli-macos">QianNiu CLI</a></strong></p>
+      <p><strong><a href="https://github.com/CyanBukkit/qianniu-cli-macos">QianNiu CLI</a></strong><br><sub>已归档 · Archived</sub></p>
       <p>面向 macOS 的千牛终端工作台，将客服会话、AI 回复与人工确认串成一条工作流。</p>
       <p><sub>A macOS terminal workspace for QianNiu customer service, AI replies and human review.</sub></p>
       <p><code>TypeScript</code> <code>macOS</code></p>

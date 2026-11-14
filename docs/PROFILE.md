@@ -15,7 +15,7 @@
 
 - [现有组织首页](https://github.com/CyanBukkit)：中国开源社区，Minecraft 插件、服务端和开发工具方向。
 - [公开仓库列表](https://github.com/orgs/CyanBukkit/repositories?type=all&sort=stargazers)及 GitHub REST API：`qianniu-cli-macos` 为 5 stars，`AVMWandMod` 为 4 stars，与 `CyanPriceTemplete` 并列第二。选择前者展示工具方向，后者展示 Minecraft 方向，不宣称二者是唯一前二。
-- [QianNiu CLI](https://github.com/CyanBukkit/qianniu-cli-macos)：macOS 千牛终端工作台、AI 回复与人工确认。
+- [QianNiu CLI](https://github.com/CyanBukkit/qianniu-cli-macos)：macOS 千牛终端工作台、AI 回复与人工确认。当前已归档，首页明确标注，按 stars 展示而非宣称活跃维护。
 - [AVM Wand Mod](https://github.com/CyanBukkit/AVMWandMod)：Alan Becker 动画权杖主题 Minecraft 模组。
 - Bing 抓取受到 robots 限制，官网抓取连接失败，未以二者作为内容证据。
 - [GitHub 官方组织首页规范](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile)
@@ -45,4 +45,4 @@ git diff --check
 
 ## 线上验收
 
-推送后在真实组织首页核对内容、图片与链接；结果补记在此。
+首页内容已在真实组织主页展示。线上 SVG 返回 HTTP 200、`image/svg+xml`，与本地验收资源逐字节一致。

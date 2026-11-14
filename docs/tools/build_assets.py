@@ -88,4 +88,3 @@ if __name__ == "__main__":
     build_badge("tag-java-kotlin.svg", "Java &amp; Kotlin", 114)
     build_badge("tag-open-source.svg", "Open source", 110)
     print("Built 4 self-contained SVG assets")
-
