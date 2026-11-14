@@ -1,75 +1,48 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CyanBukkit/.github/main/docs/assets/cyanbukkit.svg" width="960" alt="CyanBukkit — Minecraft and beyond">
+</p>
 
-**CyanBukkit **  
-*A Minecraft Server Innovation Hub  *
+<p align="center">
+  <strong>从方块出发 把想法做成作品</strong><br>
+  <sub>From blocks to ideas brought to life</sub>
+</p>
 
----
+<p align="center">
+  来自中国的开源社区，专注 Minecraft 插件、模组与开发工具，也探索实用的自动化。<br>
+  An open-source community from China building Minecraft plugins, mods, developer tools and practical automation.
+</p>
 
-### 🌐 About Us
+<p align="center">
+  <img src="https://raw.githubusercontent.com/CyanBukkit/.github/main/docs/assets/tag-minecraft.svg" height="28" alt="Minecraft">
+  <img src="https://raw.githubusercontent.com/CyanBukkit/.github/main/docs/assets/tag-java-kotlin.svg" height="28" alt="Java and Kotlin">
+  <img src="https://raw.githubusercontent.com/CyanBukkit/.github/main/docs/assets/tag-open-source.svg" height="28" alt="Open source">
+</p>
 
-**CyanBukkit** is a China-based open-source studio dedicated to:  
-- Minecraft server development  
-- Plugin ecosystem optimization  
-- Next-generation gameplay design  
+### 热门项目 · Featured projects
 
-📁 代码仓库:  
-- GitHub 开源项目: https://github.com/CyanBukkit  (常年不更新)
-- 多元化项目存储: https://gitee.com/cyanbukkit     (日更)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/CyanBukkit/qianniu-cli-macos">QianNiu CLI</a></strong></p>
+      <p>面向 macOS 的千牛终端工作台，将客服会话、AI 回复与人工确认串成一条工作流。</p>
+      <p><sub>A macOS terminal workspace for QianNiu customer service, AI replies and human review.</sub></p>
+      <p><code>TypeScript</code> <code>macOS</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/CyanBukkit/AVMWandMod">AVM Wand Mod</a></strong></p>
+      <p>把 Alan Becker 动画中的权杖带进 Minecraft，让方块世界多一种玩法。</p>
+      <p><sub>A Minecraft mod bringing the staffs from Alan Becker’s animations into the game.</sub></p>
+      <p><code>Java</code> <code>Minecraft</code></p>
+    </td>
+  </tr>
+</table>
 
----
+<p align="center">
+  从一个 Issue 或 Pull Request 开始，一起把想法做好。<br>
+  <sub>Start with an issue or pull request. Build with us.</sub>
+</p>
 
-### 🛠️ Core Mission
- Bridging players and technological innovation 
- Promoting open-source collaboration in server communities 
- Exploring the future of Minecraft server technology 
-
----
-
-### 🚀  Key Goals
-**核心框架开发** 
-✅ Building robust Spigot/Bukkit core frameworks  
-
-**生态建设**  
-📚 Creating revolutionary cross-version plugin systems  
-
-**开发者工具**  
-🛠️ Developing developer-friendly toolchains  
-
----
-
-### 🎯  Slogan
-*Beginning with Integration into the New Era*
-
----
-
-### 🔧  Tech Stack
-
-```scala
-"Java 17+"       :: "核心开发语言",
-"Spigot/Bukkit"  :: "插件开发框架", 
-"MySQL"          :: "数据存储",
-"Redis"          :: "缓存系统",
-"Nginx"          :: "反向代理",
-"Gradle"         :: "项目构建",
-"全版本支持"      :: "Minecraft 1.8 → 1.20+"
-```
-
----
-
-### 📦 开源项目 | Open Source
-[![CyanTemplete](https://img.shields.io/badge/开发模板-CyanTemplete-blue?logo=github)](https://github.com/CyanBukkit/CyanTemplete)  
-[![AutoBukkitPluginMake](https://img.shields.io/badge/AI插件开发-AutoBukkitPluginMake-green?logo=openai)](https://github.com/CyanBukkit/AutoBukkitPluginMake)  
-[![CyanShop](https://img.shields.io/badge/经济系统-CyanShop-orange?logo=shopware)](https://github.com/CyanBukkit/CyanShop)  
-
----
-
-### 📩 联系我们 | Contact
-
-```properties
-GitHub:  https://github.com/CyanBukkit
-Email:   admin@lanternmc.cn
-官网:     https://www.cyanbukkit.net 
-```
-
-<sub>🕒 中国标准时间 UTC+8 响应</sub>
-
-[![](https://www.go176.net/content/uploadfile/202309/b5111695853313.png)](https://awacode.top/lyxy)
+<p align="center">
+  <a href="https://github.com/orgs/CyanBukkit/repositories">探索项目 · Explore</a> &nbsp; / &nbsp;
+  <a href="https://gitee.com/cyanbukkit">Gitee</a>
+</p>
